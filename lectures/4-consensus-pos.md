@@ -64,6 +64,7 @@ The table shows various consensus methods classified by the scarce resource that
 | Raft             |      |      |              |        |         | :heavy_check_mark: | 2c+1  | Quorum             |
 | Hashgraph        |      |      |              |        |         | :heavy_check_mark: | 3f+1  | Hashgraph, IOTA   |
 | DPoS             |      |      |              | :heavy_check_mark: |         | :heavy_check_mark: | 3f+1 -- 2f+1 | Steem, EOS |
+| ORV              |      |      |              | :heavy_check_mark: |         | :heavy_check_mark: | 3f+1  | Nano               |
 | PoS              |      |      |              | :heavy_check_mark: |         |              | 3f+1  | Ethereum**, Decred |
 | Tendermint       |      |      |              | :heavy_check_mark: |         |              | 3f+1  | Cosmos   |
 | PoW              |      |      | :heavy_check_mark: |        |         |              | 50\%  | Bitcoin   |
@@ -74,7 +75,7 @@ The table shows various consensus methods classified by the scarce resource that
 | PoSpaceTime      | :heavy_check_mark: | :heavy_check_mark: |              |        |         |              | 50\%  | Filecoin  |
 | PoMemory         | :heavy_check_mark: |      | :heavy_check_mark: |        |         |              | 50\%  | Zcash, Beam        |
 | PoHumanWork      |      | :heavy_check_mark: |              |        | :heavy_check_mark: |              | -     | none   |
-> Table: Taxonomy of blockchain consensus methods. The primary classification is by Scarce Resource that the blockchain occupies. *cc is clock-cycles; **Ethereum switched from Proof-of-Work to Proof-of-Stake in September, 2022. Source: Nijsse & Litchfield, 2020.
+> Table: Taxonomy of blockchain consensus methods. The primary classification is by Scarce Resource that the blockchain occupies. *cc is clock-cycles; **Ethereum switched from Proof-of-Work to Proof-of-Stake in September, 2022. Source: Nijsse & Litchfield, 2020. ORV (Open Representative Voting) row: votes weighted by delegated `XNO` with no funds locked, confirmation at >67% of online vote weight, per the [Nano docs](https://docs.nano.org/protocol-design/orv-consensus/).
 
 **Clock-cycles** The *work* in a proof-of-work system is the computational work done by the processor in finding a hash value subject to some target requirement. Similar to physics work being non-reversible, the computational work done by a chip cannot be recovered or undone. Clock-cycles are scarce because the energy input has non-zero cost. A cryptographic requirement here is that the hash function is one-way—given any hash the data cannot be inferred, and easily verifiable – given the data the hash can be checked against the target.
 
